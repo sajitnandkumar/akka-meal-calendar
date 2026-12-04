@@ -86,7 +86,7 @@ twice in a day. Use a bank recipe at most once per week; rotate across weeks.
 - Slot: breakfast. Tag: soya.
 
 ### 45. Kerala Kadala Curry (kala chana)
-- Source: youtu.be/064wNL5j2wc (Kannur kitchen) — app submission, 26 Oct 2026. Full recipe in description.
+- Source: youtu.be/064wNL5j2wc (Kannur kitchen) — app submission, 26 Oct 2026. Full recipe in description.; also youtu.be/56_PdZiLpVk (Shaan Geo: ½ cup thick coconut milk, 4 tbsp coconut oil, 2 tsp salt — app submission, 26 Oct 2026; same adaptations, coconut milk ¼ cup thin)
 - As posted: 1 cup brown chana pressure-cooked with turmeric + salt; masala of 1 tbsp ghee, cinnamon/cloves/cardamom/fennel, ginger-garlic, 1 onion, ½ tomato, ½ cup coconut, coriander/chilli/garam masala; tempered with 1 tbsp oil, fennel, green chilli, curry leaves.
 - Adaptations: ghee + oil total ≤1 tbsp (one tempering, not two); coconut ½ cup → 2 tbsp; salt light. Gravy → always with 1 millet roti or ⅓ bowl matta/brown rice (never appam/dosa as posted). ~200g cooked chana S / 100g V as the anchor.
 - Slot: lunch/dinner. Tag: chana.
@@ -101,7 +101,49 @@ twice in a day. Use a bank recipe at most once per week; rotate across weeks.
 - Source: youtu.be/h2giGfSozbI (Rajshri Food, Varun Inamdar) — app submission, 26 Oct 2026. Full recipe in description.
 - As posted: 1 cup toor dal pressure-cooked; tempering of 2 tbsp oil, mustard, cumin, hing, curry leaves, green chilli, garlic; tomato, chilli powder, kokum, 1 tbsp goda masala, ½ tsp sugar/jaggery, salt, coriander; boiled 7-8 min.
 - Adaptations: DROP the sugar/jaggery (kokum alone gives the sour-sweet note); oil 2 tbsp → 1 tbsp; salt light (goda masala carries flavour). A thin toor dal is a SIDE, not a protein anchor — serve a small bowl beside a dry anchor (paneer/soya/chicken sukka) with ⅓ bowl matta rice; never as the main.
-- Slot: lunch/dinner side. Tag: dal (side).
+- Slot: lunch/dinner side. Tag: dal (side). Listed under the Sides group in the app.
+
+### 65. Soya Fry (HomeCookingShow)
+- Source: youtu.be/gnzFKD2BRNA (HomeCookingShow) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: ground masala of pepper, coriander, cumin, fennel, cinnamon, cloves, cardamom, star anise, 4 red chillies; 2 cups soya chunks, 2 tbsp oil, 2 onions, ginger-garlic, tomato, green chilli, turmeric, 1 tsp salt, Kashmiri chilli, coriander powder, 2 cups water, curry + coriander leaves; cooked down dry.
+- Adaptations: oil 2 tbsp → 1 tbsp; salt light; otherwise compliant. Dry → "(no grain)" at lunch, 1 millet roti or ⅓ bowl matta rice at dinner. 180g S / 90g V (soaked). Treat as the same dish as #42 for the 2-day rule.
+- Slot: lunch/dinner. Tag: soya.
+
+### 67. Soya Chilli (pan)
+- Source: youtube.com/shorts/Lnr4OeAOgcU (Remix Food Taste, "Soya Chilli High protein low Calories") — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: Indo-Chinese chilli soya — soya chunks tossed with capsicum, onion, garlic, green chilli and a soy-chilli sauce.
+- Adaptations: NOT deep-fried — boiled/squeezed chunks seared on the tawa with 1 tbsp oil, no cornflour batter; soy sauce ≤1 tsp low-sodium (or skip — use pepper, chilli, vinegar, lemon); NO sugar/ketchup; salt light. Dry → "(no grain)" allowed. 180g S / 90g V. Capsicum counts as one of the week's veg.
+- Slot: lunch/dinner. Tag: soya.
+
+### 68. Chikkar Chole
+- Source: youtube.com/shorts/bQ9lrZKvZaM (Chef Prateek's Kitchen) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: Punjabi-style dark, thick chole — chickpeas pressure-cooked with tea/spices, then simmered into a thick onion-tomato-ginger masala.
+- Adaptations: oil/ghee ≤1 tbsp; salt light; no bhature/kulcha — carrier is 1 millet roti or ⅓ bowl matta/brown rice. Chana ~200g cooked S / 100g V as the anchor.
+- Slot: lunch/dinner. Tag: chana.
+
+### 74. Masoor Pulao (matta rice)
+- Source: youtube.com/shorts/y4yqqbkGpCU (Ganesh shedge, Maharashtrian masoor pulav) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: one-pot pulao of whole masoor with rice, onion, ginger-garlic, goda/garam masala.
+- Adaptations: rice → Kerala matta or brown rice ONLY, SMALL share (⅓ bowl a serving) with the whole masoor raised to be the anchor (~200g cooked S / 100g V); oil/ghee ≤1 tbsp; salt light. Serve with hung-curd raita + salad.
+- Slot: lunch/dinner (grain built in). Tag: masoor (legume).
+
+### 75. Pumpkin-Chickpea Curry
+- Source: youtube.com/shorts/T6VnwQA38hQ (Nico's Recipes / theplantbasedschool.com) — app submission, 26 Oct 2026. Description gives the concept; full recipe on the linked site.
+- Concept: one-pot pumpkin pieces + chickpeas in a tomato-coconut curry sauce, ~30-40 min.
+- Adaptations: chickpeas are the anchor (~200g cooked S / 100g V) — pumpkin ≤100g a head and the bulk from bottle gourd/cauliflower; coconut milk thin, ≤¼ cup S; oil ≤1 tbsp; no sugar/maple; salt light. Curry → with 1 millet roti or ⅓ bowl matta/brown rice.
+- Slot: lunch/dinner. Tag: chana.
+
+### 79. Kala Chana Sandwich (sourdough)
+- Source: youtube.com/shorts/qNQjcE5uTL8 (Remix Food Taste) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: spiced mashed kala chana filling (onion, chilli, coriander, chaat-style spices) in a toasted sandwich.
+- Adaptations: whole-grain sourdough ONLY (1-2 slices); no cheese/mayo/butter — bind with hung curd; chana ~200g cooked S / 100g V; salt light; ½ tsp oil on the tawa. At breakfast add 150g/100g hung curd on the side.
+- Slot: breakfast or lunch (grain built in). Tag: chana.
+
+### 81. Vanpayar Mezhukkupuratti (red cowpeas / lobia stir-fry)
+- Source: youtu.be/oac4_Z_O6rU (Shaan Geo) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted (serves 4): 1 cup red cowpeas pressure-cooked with chilli, turmeric, salt; 2½ tbsp coconut oil, 6 garlic, 10 shallots, curry leaves, chilli flakes, pepper; stir-fried dry.
+- Adaptations: coconut oil 2½ tbsp → 1 tbsp; salt light; otherwise compliant. Lobia is an allowed legume anchor — ~200g cooked S / 100g V. Dry → "(no grain)" at lunch; small grain + greens at dinner.
+- Slot: lunch/dinner. Tag: lobia (legume).
 
 ## Chicken (rotate — max 3 chicken meals/week)
 
@@ -252,6 +294,24 @@ use at most one per week (they also count toward the 3-chicken cap).
 - Adaptations: whole-grain sourdough ONLY (1-2 slices); dressing = hung curd / Greek yogurt, NO mayo or cheese; chicken 180g S / 90g V; salt light; ½ tsp oil on the tawa. Treat as the same dish as #36 for the 2-day rule. Counts toward the 3-chicken cap.
 - Slot: lunch (grain built in) or breakfast (with hung-curd side). Tag: chicken.
 
+### 66. Chicken Keema Paratha
+- Source: youtu.be/y94D5xcemfc (Chef Ajay Chopra, "Keema Paratha" — mutton) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: 1½ cups mutton keema cooked dry with 1 tbsp oil, cumin, onion, ginger, chilli, ginger-garlic, chilli/turmeric/coriander powder, tomato, coriander-mint; stuffed into atta dough, cooked with ghee, butter to garnish.
+- Adaptations: mutton → CHICKEN keema (mutton is not in the plan's protein rotation — purine + saturated fat); whole-wheat/millet atta; ≤1 tsp ghee per paratha, NO butter garnish; salt light. 2 parathas S / 1 V with 150g/100g hung curd. Counts toward the 3-chicken cap.
+- Slot: breakfast. Tag: chicken.
+
+### 69. Palak Chicken Keema
+- Source: youtu.be/wcZ-_70_Nfs (Sanjeev Kapoor Khazana) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: 250g chicken mince, 3 tbsp oil, 3 onions, ginger, 12-15 garlic, shredded spinach + 1 cup spinach purée, tomato, ¼ cup peas, garam masala, tomato purée, coriander, lemon; served with pav.
+- Adaptations: oil 3 tbsp → 1 tbsp; peas token or dropped; salt light; NO pav — "(no grain)" at lunch or 1 millet roti / 1 slice sourdough at dinner. Chicken 180g S / 90g V. Palak counts as the week's leafy green. Counts toward the 3-chicken cap.
+- Slot: lunch/dinner. Tag: chicken.
+
+### 73. Makhani-style Chicken (curd gravy, no butter-cream)
+- Source: youtube.com/shorts/axQVUALmY0E (She Cooks, "Restaurant Style Butter Chicken") — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: 500g boneless chicken marinated in chilli, cumin, garam masala, ginger-garlic, lemon; gravy of 5 tbsp butter, onion, 3 tomatoes, 20 cashews, Kashmiri chilli, coriander, turmeric, 5 tbsp cream, 1 tsp sugar, kasuri methi, salt.
+- Adaptations: this is only allowed in a heavily adapted form — DROP the sugar; butter 5 tbsp → 1 tbsp (or 1 tbsp ghee); cream 5 tbsp → hung curd / Greek yogurt whisked in off the flame; cashews 20 → 5; chicken pan-seared on the tawa (no tandoor/grill); salt light. Gravy → with 1 millet roti or ⅓ bowl matta/brown rice. 180g S / 90g V. Counts toward the 3-chicken cap. Sibling of #6 Malai Chicken.
+- Slot: lunch/dinner. Tag: chicken.
+
 ## Paneer & egg
 
 ### 32. Creamy Paneer Sandwich (sourdough)
@@ -282,7 +342,7 @@ use at most one per week (they also count toward the 3-chicken cap).
 - Slot: breakfast. Tag: paneer.
 
 ### 26. Paneer Pulao
-- Source: youtube.com/shorts/C7YYGHnrASs (Ammis foodblog) — app submission. No recipe in description; details in video.
+- Source: youtube.com/shorts/C7YYGHnrASs (Ammis foodblog) — app submission. No recipe in description; details in video.; also youtube.com/shorts/fkuMh9Isi6s (HomeCookingShow: 200g paneer, 1 cup basmati, 3 tbsp oil + 2 tsp ghee, ½ cup peas — app submission, 26 Oct 2026; same adaptations: matta/brown rice only, oil ≤1 tbsp, peas token)
 - Concept: one-pot paneer pulao. Adaptations: Kerala matta or brown rice ONLY, small grain share (⅓ bowl serving) with paneer increased to 200g S / 100g V; light salt/oil.
 - Slot: lunch/dinner (grain built in). Tag: paneer.
 
@@ -358,6 +418,48 @@ use at most one per week (they also count toward the 3-chicken cap).
 - Adaptations: the soup alone has no protein — paneer is NOT optional here: 200g S / 100g V, seared 1 min on the tawa and stirred in; DROP the macaroni/pasta (maida) and the cream/coconut milk; pumpkin halved and bulked with bottle gourd/cauliflower (carrot + pumpkin are sweet); 1 tsp ghee ✓; salt light. Soup = a gravy → serve with 1 slice whole-grain sourdough.
 - Slot: dinner (lunch ok). Tag: paneer.
 
+### 64. Egg Cheese Sandwich (sourdough)
+- Source: youtube.com/shorts/y5MVFQB7bRw (Single Foods) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: fried-egg and cheese sandwich, pan-toasted.
+- Adaptations: whole-grain sourdough ONLY (1-2 slices); cheese ≤1 low-fat slice S or skip (use a smear of hung curd); eggs cooked on the tawa with ½ tsp oil/ghee — 3 eggs S / 2 V (whites extra fine); salt light; add 150g/100g hung curd on the side. Sibling of #14 Japanese Egg Sandwich.
+- Slot: breakfast. Tag: egg.
+
+### 71. Lehsuni Palak Paneer (Ranveer Brar)
+- Source: youtu.be/BnYVJr-zZW4 (Chef Ranveer Brar) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted (serves 2-4): spinach blanched with salt + ½ tsp baking soda, blended with green garlic + chilli; 2 tbsp oil, dry red chilli, cumin, sliced garlic, spinach paste, 1 tsp ghee, pinch of sugar, a roasted coriander-pepper-cumin masala, tomato; 500g paneer shallow-fried then soaked.
+- Adaptations: paneer NOT fried — add raw or sear 1 min on the tawa; oil + ghee total ≤1 tbsp; DROP the sugar and the baking soda (blanch plain, cool fast); salt light. Semi-dry/gravy → with 1 millet roti or ⅓ bowl matta rice. 200g S / 100g V. Treat as the same dish as #59 for the 2-day rule.
+- Slot: lunch/dinner. Tag: paneer.
+
+### 72. Palak Paneer Bhurji
+- Source: youtube.com/shorts/HunYr1j_EaY (Sagar's Kitchen) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: crumbled paneer scrambled with chopped palak, onion, tomato, ginger-garlic, chilli and spices — dry.
+- Adaptations: oil ≤1 tbsp; no butter/cream; salt light. Dry → "(no grain)" allowed; small grain at dinner. 200g S / 100g V.
+- Slot: lunch/dinner (breakfast ok with hung curd). Tag: paneer.
+
+### 76. Bharwa Shimla Mirch (paneer-stuffed)
+- Source: youtube.com/shorts/UFoJVpTLsnE (Parul's Kitchen) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: capsicum halves stuffed with a spiced filling (usually potato/besan) and pan-cooked covered.
+- Adaptations: stuffing = crumbled paneer 200g S / 100g V with onion, chilli, coriander and a little besan (no potato); cooked covered on the tawa with 1 tbsp oil — no oven; salt light. Capsicum counts as one of the week's veg. Dry → "(no grain)" allowed.
+- Slot: lunch/dinner. Tag: paneer.
+
+### 77. Matar Paneer
+- Source: youtube.com/shorts/KN7frgOv_EM (Chef Prateek's Kitchen) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: paneer and green peas in an onion-tomato-cashew gravy.
+- Adaptations: peas → token (≤2 tbsp) or swap for beans/capsicum (starchy-veg limit); no cream, cashews ≤4 or hung curd instead; oil ≤1 tbsp; salt light. Gravy → with 1 millet roti or ⅓ bowl matta/brown rice. 200g S / 100g V. Treat as the same dish as #60 for the 2-day rule.
+- Slot: lunch/dinner. Tag: paneer.
+
+### 78. Green Peas & Tofu Masala
+- Source: youtube.com/shorts/DAv8m1QW-1k (The Cooking Channel Mangalore) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: tofu cubes and green peas in a Mangalorean-style masala.
+- Adaptations: tofu is the anchor (200g S / 100g V, firm, pan-seared not fried); peas → token or swap for beans/capsicum; oil ≤1 tbsp; salt light; coconut ≤2 tbsp if used. Masala → with 1 millet roti or ⅓ bowl matta/brown rice.
+- Slot: lunch/dinner. Tag: tofu.
+
+### 80. Kerala Egg Curry (coconut milk)
+- Source: youtu.be/_WxPRxNrEEQ (Kannamma Cooks) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: 2 tbsp coconut oil, cinnamon/cardamom/cloves/fennel, curry leaves, ginger, dry + green chillies, garlic, onion, 2 tomatoes, 1 tsp salt, turmeric/chilli/Kashmiri/pepper/garam masala/coriander, 1 cup water, ½ tsp sugar, 4 boiled eggs, 250 ml coconut milk; tempering of 1 tbsp coconut oil, shallots, curry leaves, pepper.
+- Adaptations: coconut oil 2 + 1 tbsp → 1 tbsp total; DROP the sugar; coconut milk 250 ml → ½ cup thin (or ¼ cup thick); salt light. Curry → with ⅓ bowl matta/brown rice or 1 millet roti (never appam). Eggs 4 S / 2 V.
+- Slot: lunch/dinner. Tag: egg.
+
 ---
 
 Adding recipes: append an entry in this format (source, as-posted, adaptations,
@@ -404,3 +506,64 @@ an allowed fish and can be made steamed.
 - As posted (serves 2-3): 4-6 pomfret slices; paste of 4-5 dry red chillies, garlic, ginger, ½ tsp coriander seeds, 1 onion, 1 tomato, ¾ cup fresh coconut, turmeric; 2 tbsp oil, ½ onion, Kashmiri chilli, salt, kokum/tamarind; fish simmered in the rassa.
 - Adaptations: steam the pomfret separately (~180-200g S / 90g V) and spoon the rassa over — don't simmer it in the oil; oil 2 tbsp → 1 tbsp; coconut ¾ cup → 3 tbsp; salt light (kokum carries the sourness). Curry → always with ⅓ bowl matta/brown rice. White pomfret ✓. One of the max-2 fish meals (same fish as the week's other fish meal, ≥2 days apart).
 - Slot: lunch/dinner. Tag: fish (white pomfret).
+
+### 70. Sorshe Bhetki (steamed seabass in mustard gravy)
+- Source: youtu.be/ULXKFcVUOEo (Desi Seasoning Bengali) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: ½ kg bhetki (barramundi = Asian seabass) rubbed with turmeric + salt and fried in mustard oil; paste of 3 tbsp mustard seeds, 2 tbsp coconut, green chilli, turmeric, chilli powder; 5 tbsp mustard oil, 3 cups water; fish simmered in the mustard gravy.
+- Adaptations: fish NOT fried — steam the turmeric-rubbed seabass separately (~180-200g S / 90g V) and spoon the mustard gravy over; mustard oil 5 tbsp → 1 tbsp (a few drops raw at the end for aroma); salt light; chilli powder halved. Gravy → with ⅓ bowl matta/brown rice. Seabass ✓ (allowed fish). One of the max-2 fish meals.
+- Slot: lunch/dinner. Tag: fish (seabass).
+
+## Sides (NOT protein anchors)
+
+Vegetable, dal and curd sides from app submissions. They never anchor a meal:
+pair each with a protein anchor from the sections above. Listed in the app's
+Recipes tab as a "Sides" group. Same rules: ≤1 tbsp oil, coconut ≤2-3 tbsp,
+no sugar/jaggery, light salt, stovetop only.
+
+### 82. Dahi Chutney (curd chutney)
+- Source: youtube.com/shorts/RzMSbx2LueE (The moody chef) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: coriander, green chilli, garlic, cumin, fennel, pepper, salt ground coarse; sautéed in oil with mustard + cumin, cooled, mixed into curd.
+- Adaptations: hung curd / Greek yogurt instead of plain curd (protein); oil ≤1 tsp; salt light. A dip for parathas/chillas/sandwiches or a raita stand-in.
+- Slot: side (any meal). Tag: curd (exempt dairy).
+
+### 83. Kerala Erissery (pumpkin-dal, coconut)
+- Source: youtube.com/shorts/oo-AZwbMxN0 (SaKarasaathamum Vadakarium, Cook with Comali recipe) and youtube.com/shorts/HIJd2TTWc2w (Thalbinas Kitchen, Chef Pillai's nadan erissery with vanpayar) — app submissions, 26 Oct 2026. Quick recipe in the first description.
+- As posted: ¼ cup moong + ½ cup toor dal pressure-cooked; 2½ cups pumpkin cooked with turmeric, chilli, pepper, salt; ¾ cup coconut + cumin paste; tempering of coconut oil, mustard, urad dal, red chilli, grated coconut, curry leaves; served with rice and appalam.
+- Adaptations: SIDE only (pumpkin is sweet, dal is thin) — small bowl; pumpkin halved and bulked with ash gourd; coconut ¾ cup → 2 tbsp in the paste, none in the tempering; coconut oil ≤1 tsp; salt light; NO appalam (papad is banned). Pair with a dry anchor + ⅓ bowl matta rice.
+- Slot: side. Tag: veg + dal side.
+
+### 84. Bharwa Baingan (stuffed brinjal)
+- Source: youtube.com/shorts/DB7s1aXqXaA (Maatuz little world) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: small brinjals slit and stuffed with a besan/peanut/coconut spice masala, pan-cooked covered.
+- Adaptations: oil ≤1 tbsp (not the usual ¼ cup); no jaggery/sugar in the stuffing; peanut/coconut ≤2 tbsp; salt light; cooked covered on the tawa/kadai. Brinjal counts as one of the week's 5 veg. Pair with a protein anchor.
+- Slot: side (lunch/dinner). Tag: veg side.
+
+### 85. Lal Saag Bhaja (red amaranth stir-fry)
+- Source: youtube.com/shorts/SJ7VQ03f89A (The Bong Gastronomists) — app submission, 26 Oct 2026. Title only; details in video.
+- Concept: Bengali red amaranth stir-fried with garlic, dry chilli and nigella/mustard in mustard oil.
+- Adaptations: mustard oil ≤1 tbsp; salt light; no sugar (some versions add a pinch). Amaranth counts as the week's leafy green. Pair with a protein anchor.
+- Slot: side (lunch/dinner). Tag: greens side.
+
+### 86. Cheera Curry (Kerala red spinach, coconut)
+- Source: youtube.com/shorts/uBeE8BMDL1Q (Lijisha Edachira) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: 2 cups red spinach, 1 onion, garlic, green chilli, cumin, turmeric, chilli powder, ½ cup coconut paste, salt, 2 tbsp oil; simmered 5-7 min.
+- Adaptations: coconut ½ cup → 2 tbsp; oil 2 tbsp → 1 tbsp; salt light. Amaranth = the week's leafy green. Pair with a protein anchor + ⅓ bowl matta rice.
+- Slot: side (lunch/dinner). Tag: greens side.
+
+### 87. Horse Gram Chutney (kollu thogayal)
+- Source: youtu.be/iS1YRe9wb8k (HomeCookingShow) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: ½ cup horse gram dry-roasted; chana + urad dal, 15 red chillies, 7 garlic, tamarind, ½ cup coconut fried in 2 tsp oil; 1 tsp rock salt, hing; ground; tempered with 3 tsp oil, mustard, cumin, curry leaves.
+- Adaptations: coconut ½ cup → 2 tbsp; chillies 15 → 5; oil 2 + 3 tsp → 1 tsp total; salt light. Horse gram is a legume, so it adds protein, but a spoonful is a side, not an anchor. Serve with ⅓ bowl matta rice + a protein anchor, or on a chilla.
+- Slot: side. Tag: legume side.
+
+### 88. Vellarikka Kichadi (cucumber-curd)
+- Source: youtu.be/I76DJfBa3U4 (Shaan Geo) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted: 250g yellow cucumber cooked with salt; paste of 1 cup coconut, ½ cup curd, green chilli; crushed mustard, ½ cup more curd, salt; tempered with 3 tbsp coconut oil, mustard, dry chilli, curry leaves.
+- Adaptations: coconut 1 cup → 3 tbsp; curd → hung curd / Greek yogurt (whisked, off the flame); coconut oil 3 tbsp → 1 tsp; salt 1½ tsp → light. Cucumber is a staple. Works as the raita of a meal.
+- Slot: side. Tag: curd side (exempt dairy).
+
+### 89. Parippu Curry (Kerala toor dal — SIDE only)
+- Source: youtu.be/eHUKcraNLJQ (Shaan Geo) — app submission, 26 Oct 2026. Full recipe in description.
+- As posted (serves 6): 1 cup toor dal pressure-cooked with onion, tomato, green chilli, 1½ tsp salt, turmeric; tempered with 3 tbsp oil, mustard, 8 garlic, dry chilli, shallots, curry leaves.
+- Adaptations: oil 3 tbsp → 1 tbsp; salt light. A thin toor dal is a SIDE, not a protein anchor — small bowl beside a dry anchor with ⅓ bowl matta rice. Treat as the same side as #47 Amti.
+- Slot: side. Tag: dal (side).

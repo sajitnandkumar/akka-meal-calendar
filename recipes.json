@@ -92,6 +92,33 @@
             "te": "ఎగ్ బ్రెడ్ మసాలా (సోర్‌డో)"
           },
           "video": "https://youtu.be/ecGyrMRyKZI"
+        },
+        {
+          "name": {
+            "en": "Egg Cheese Sandwich (sourdough)",
+            "hi": "अंडा चीज़ सैंडविच (सोरडो)",
+            "kn": "ಎಗ್ ಚೀಸ್ ಸ್ಯಾಂಡ್‌ವಿಚ್ (ಸೋರ್‌ಡೋ)",
+            "te": "ఎగ్ చీజ్ శాండ్‌విచ్ (సోర్‌డో)"
+          },
+          "video": "https://youtube.com/shorts/y5MVFQB7bRw"
+        },
+        {
+          "name": {
+            "en": "Chicken Keema Paratha",
+            "hi": "चिकन कीमा पराठा",
+            "kn": "ಚಿಕನ್ ಕೀಮಾ ಪರೋಟ",
+            "te": "చికెన్ కీమా పరాఠా"
+          },
+          "video": "https://youtu.be/y94D5xcemfc"
+        },
+        {
+          "name": {
+            "en": "Kala Chana Sandwich (sourdough)",
+            "hi": "काला चना सैंडविच (सोरडो)",
+            "kn": "ಕಪ್ಪು ಕಡಲೆ ಸ್ಯಾಂಡ್‌ವಿಚ್ (ಸೋರ್‌ಡೋ)",
+            "te": "నల్ల శనగ శాండ్‌విచ్ (సోర్‌డో)"
+          },
+          "video": "https://youtube.com/shorts/qNQjcE5uTL8"
         }
       ]
     },
@@ -168,6 +195,24 @@
                 "te": "కేరళ సోయా ఫ్రై (తవా)"
               },
               "video": "https://youtube.com/shorts/vjCR39P4CsI"
+            },
+            {
+              "name": {
+                "en": "Soya Fry (HomeCookingShow)",
+                "hi": "सोया फ्राई (होमकुकिंग)",
+                "kn": "ಸೋಯಾ ಫ್ರೈ (ಹೋಮ್‌ಕುಕಿಂಗ್)",
+                "te": "సోయా ఫ్రై (హోమ్‌కుకింగ్)"
+              },
+              "video": "https://youtu.be/gnzFKD2BRNA"
+            },
+            {
+              "name": {
+                "en": "Soya Chilli (pan)",
+                "hi": "सोया चिली (तवा)",
+                "kn": "ಸೋಯಾ ಚಿಲ್ಲಿ (ತವಾ)",
+                "te": "సోయా చిల్లీ (తవా)"
+              },
+              "video": "https://youtube.com/shorts/Lnr4OeAOgcU"
             }
           ]
         },
@@ -250,6 +295,61 @@
                 "te": "క్యారెట్-గుమ్మడికాయ సూప్ (పనీర్‌తో)"
               },
               "video": "https://www.instagram.com/reel/DSme9Otk4B-/"
+            },
+            {
+              "name": {
+                "en": "Lehsuni Palak Paneer",
+                "hi": "लहसुनी पालक पनीर",
+                "kn": "ಲೆಹ್ಸುನಿ ಪಾಲಕ್ ಪನೀರ್",
+                "te": "లెహ్సునీ పాలక్ పనీర్"
+              },
+              "video": "https://youtu.be/BnYVJr-zZW4"
+            },
+            {
+              "name": {
+                "en": "Palak Paneer Bhurji",
+                "hi": "पालक पनीर भुर्जी",
+                "kn": "ಪಾಲಕ್ ಪನೀರ್ ಭುರ್ಜಿ",
+                "te": "పాలక్ పనీర్ భుర్జీ"
+              },
+              "video": "https://youtube.com/shorts/HunYr1j_EaY"
+            },
+            {
+              "name": {
+                "en": "Bharwa Shimla Mirch (paneer-stuffed)",
+                "hi": "भरवां शिमला मिर्च (पनीर)",
+                "kn": "ಭರ್ವಾ ಶಿಮ್ಲಾ ಮಿರ್ಚ್ (ಪನೀರ್)",
+                "te": "భర్వా షిమ్లా మిర్చ్ (పనీర్)"
+              },
+              "video": "https://youtube.com/shorts/UFoJVpTLsnE"
+            },
+            {
+              "name": {
+                "en": "Matar Paneer",
+                "hi": "मटर पनीर",
+                "kn": "ಮಟರ್ ಪನೀರ್",
+                "te": "మటర్ పనీర్"
+              },
+              "video": "https://youtube.com/shorts/KN7frgOv_EM"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Tofu",
+            "hi": "टोफू",
+            "kn": "ಟೋಫು",
+            "te": "టోఫు"
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Green Peas & Tofu Masala",
+                "hi": "मटर टोफू मसाला",
+                "kn": "ಮಟರ್ ಟೋಫು ಮಸಾಲಾ",
+                "te": "మటర్ టోఫు మసాలా"
+              },
+              "video": "https://youtube.com/shorts/DAv8m1QW-1k"
             }
           ]
         },
@@ -296,6 +396,15 @@
                 "te": "మంగళూరు ఎగ్ కర్రీ"
               },
               "video": "https://youtube.com/shorts/pbzM1HO0MV0"
+            },
+            {
+              "name": {
+                "en": "Kerala Egg Curry (coconut milk)",
+                "hi": "केरल अंडा करी (नारियल दूध)",
+                "kn": "ಕೇರಳ ಮೊಟ್ಟೆ ಕರಿ (ತೆಂಗಿನ ಹಾಲು)",
+                "te": "కేరళ ఎగ్ కర్రీ (కొబ్బరి పాలు)"
+              },
+              "video": "https://youtu.be/_WxPRxNrEEQ"
             }
           ]
         },
@@ -336,12 +445,39 @@
             },
             {
               "name": {
-                "en": "Maharashtrian Amti (side)",
-                "hi": "महाराष्ट्रीयन आमटी (साइड)",
-                "kn": "ಮಹಾರಾಷ್ಟ್ರ ಆಮಟಿ (ಸೈಡ್)",
-                "te": "మహారాష్ట్ర ఆమ్టీ (సైడ్)"
+                "en": "Chikkar Chole",
+                "hi": "चिक्कड़ छोले",
+                "kn": "ಚಿಕ್ಕರ್ ಛೋಲೆ",
+                "te": "చిక్కర్ ఛోలే"
               },
-              "video": "https://youtu.be/h2giGfSozbI"
+              "video": "https://youtube.com/shorts/bQ9lrZKvZaM"
+            },
+            {
+              "name": {
+                "en": "Masoor Pulao (matta rice)",
+                "hi": "मसूर पुलाव (मट्टा चावल)",
+                "kn": "ಮಸೂರ್ ಪುಲಾವ್ (ಮಟ್ಟಾ ಅಕ್ಕಿ)",
+                "te": "మసూర్ పులావ్ (మట్ట బియ్యం)"
+              },
+              "video": "https://youtube.com/shorts/y4yqqbkGpCU"
+            },
+            {
+              "name": {
+                "en": "Pumpkin-Chickpea Curry",
+                "hi": "कद्दू-छोले करी",
+                "kn": "ಕುಂಬಳಕಾಯಿ-ಕಡಲೆ ಕರಿ",
+                "te": "గుమ్మడికాయ-శనగ కర్రీ"
+              },
+              "video": "https://youtube.com/shorts/T6VnwQA38hQ"
+            },
+            {
+              "name": {
+                "en": "Vanpayar Mezhukkupuratti (lobia)",
+                "hi": "वनपयर मेझुक्कुपुरट्टी (लोबिया)",
+                "kn": "ವನ್‌ಪಯರ್ ಮೆಳುಕ್ಕುಪುರಟ್ಟಿ (ಅಲಸಂದೆ)",
+                "te": "వన్‌పయర్ మెళుక్కుపురట్టి (అలసందలు)"
+              },
+              "video": "https://youtu.be/oac4_Z_O6rU"
             }
           ]
         },
@@ -429,6 +565,15 @@
                 "te": "మాల్వణీ పామ్‌ఫ్రెట్ కర్రీ (స్టీమ్డ్)"
               },
               "video": "https://youtu.be/_Ho5qMbxJmw"
+            },
+            {
+              "name": {
+                "en": "Sorshe Bhetki (steamed seabass, mustard gravy)",
+                "hi": "सरसों भेटकी (स्टीम्ड सीबास)",
+                "kn": "ಸೋರ್ಷೆ ಭೇಟ್ಕಿ (ಸ್ಟೀಮ್ಡ್ ಸೀಬಾಸ್)",
+                "te": "సోర్షే భేట్కి (స్టీమ్డ్ సీబాస్)"
+              },
+              "video": "https://youtu.be/ULXKFcVUOEo"
             }
           ]
         },
@@ -664,6 +809,115 @@
                 "te": "చికెన్ శాండ్‌విచ్ (సోర్‌డో)"
               },
               "video": "https://youtube.com/shorts/U-F2947a_gc"
+            },
+            {
+              "name": {
+                "en": "Palak Chicken Keema",
+                "hi": "पालक चिकन कीमा",
+                "kn": "ಪಾಲಕ್ ಚಿಕನ್ ಕೀಮಾ",
+                "te": "పాలక్ చికెన్ కీమా"
+              },
+              "video": "https://youtu.be/wcZ-_70_Nfs"
+            },
+            {
+              "name": {
+                "en": "Makhani-style Chicken (curd, no butter-cream)",
+                "hi": "मखनी स्टाइल चिकन (दही, बिना मक्खन)",
+                "kn": "ಮಖನಿ ಸ್ಟೈಲ್ ಚಿಕನ್ (ಮೊಸರು)",
+                "te": "మఖనీ స్టైల్ చికెన్ (పెరుగు)"
+              },
+              "video": "https://youtube.com/shorts/axQVUALmY0E"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Sides (not anchors)",
+            "hi": "साइड डिश",
+            "kn": "ಸೈಡ್ ಡಿಶ್",
+            "te": "సైడ్ డిష్"
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Maharashtrian Amti (side)",
+                "hi": "महाराष्ट्रीयन आमटी (साइड)",
+                "kn": "ಮಹಾರಾಷ್ಟ್ರ ಆಮಟಿ (ಸೈಡ್)",
+                "te": "మహారాష్ట్ర ఆమ్టీ (సైడ్)"
+              },
+              "video": "https://youtu.be/h2giGfSozbI"
+            },
+            {
+              "name": {
+                "en": "Dahi Chutney",
+                "hi": "दही चटनी",
+                "kn": "ಮೊಸರು ಚಟ್ನಿ",
+                "te": "పెరుగు చట్నీ"
+              },
+              "video": "https://youtube.com/shorts/RzMSbx2LueE"
+            },
+            {
+              "name": {
+                "en": "Kerala Erissery (pumpkin-dal)",
+                "hi": "केरल एरिश्शेरी",
+                "kn": "ಕೇರಳ ಎರಿಶ್ಶೇರಿ",
+                "te": "కేరళ ఎరిశ్శేరి"
+              },
+              "video": "https://youtube.com/shorts/oo-AZwbMxN0"
+            },
+            {
+              "name": {
+                "en": "Bharwa Baingan",
+                "hi": "भरवां बैंगन",
+                "kn": "ಭರ್ವಾ ಬದನೆಕಾಯಿ",
+                "te": "భర్వా వంకాయ"
+              },
+              "video": "https://youtube.com/shorts/DB7s1aXqXaA"
+            },
+            {
+              "name": {
+                "en": "Lal Saag Bhaja (red amaranth)",
+                "hi": "लाल साग भाजा",
+                "kn": "ಲಾಲ್ ಸಾಗ್ ಭಾಜಾ (ಕೆಂಪು ಹರಿವೆ)",
+                "te": "లాల్ సాగ్ భాజా (ఎర్ర తోటకూర)"
+              },
+              "video": "https://youtube.com/shorts/SJ7VQ03f89A"
+            },
+            {
+              "name": {
+                "en": "Cheera Curry (red spinach)",
+                "hi": "चीरा करी (लाल पालक)",
+                "kn": "ಚೀರ ಕರಿ (ಕೆಂಪು ಹರಿವೆ)",
+                "te": "చీర కర్రీ (ఎర్ర తోటకూర)"
+              },
+              "video": "https://youtube.com/shorts/uBeE8BMDL1Q"
+            },
+            {
+              "name": {
+                "en": "Horse Gram Chutney",
+                "hi": "कुलथी चटनी",
+                "kn": "ಹುರುಳಿ ಚಟ್ನಿ",
+                "te": "ఉలవల చట్నీ"
+              },
+              "video": "https://youtu.be/iS1YRe9wb8k"
+            },
+            {
+              "name": {
+                "en": "Vellarikka Kichadi (cucumber-curd)",
+                "hi": "वेल्लरिक्का किचड़ी",
+                "kn": "ವೆಳ್ಳರಿಕ್ಕ ಕಿಚಡಿ",
+                "te": "వెళ్ళరిక్క కిచడి"
+              },
+              "video": "https://youtu.be/I76DJfBa3U4"
+            },
+            {
+              "name": {
+                "en": "Parippu Curry (side)",
+                "hi": "परिप्पु करी (साइड)",
+                "kn": "ಪರಿಪ್ಪು ಕರಿ (ಸೈಡ್)",
+                "te": "పరిప్పు కర్రీ (సైడ్)"
+              },
+              "video": "https://youtu.be/eHUKcraNLJQ"
             }
           ]
         }
